@@ -1,0 +1,76 @@
+.recipe-scroll {
+  max-height: 470px;     
+  overflow-y: auto;      
+  padding-right: 10px;   
+}
+
+
+.recipe-scroll::-webkit-scrollbar {
+  width: 6px;
+
+}
+
+.recipe-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.recipe-scroll::-webkit-scrollbar-thumb {
+  background: #ffdbd2;
+  border-radius: 10px;
+}
+
+.recipe-scroll::-webkit-scrollbar-thumb:hover {
+  background: #b46653;
+}
+.nav-tabs .nav-link:hover {
+ 
+  color: #364153;
+
+}
+.nav-tabs .nav-link{
+    color: #6a7282;
+}
+
+.nav-tabs .nav-link.active {
+ border: none !important;
+  color: #f54e06 !important; 
+  border-bottom:3px solid #f54e06 !important ;
+}
+.nutri-card {
+  background: #f9fafb;
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nutri-card .title {
+  color: #475569;
+  font-weight: 500;
+}
+
+.nutri-card .value {
+  margin-left: auto;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+
+.orange { background: #fff3e6; color: #ff7a00; }
+.blue   { background: #e6f0ff; color: #2563eb; }
+.yellow { background: #fff8e1; color: #eab308; }
+.red    { background: #fee2e2; color: #ef4444; }
+.green  { background: #dcfce7; color: #22c55e; }
+.pink   { background: #fce7f3; color: #ec4899; }
